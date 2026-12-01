@@ -1,134 +1,155 @@
-=== Sync Start: 2026-11-30 05:54:51 ===
+=== Sync Start: 2026-12-01 13:59:09 ===
 >> Pulling louislam/uptime-kuma:2...
 2: Pulling from louislam/uptime-kuma
-4d1f8d9b4b57: Pulling fs layer
-dd051e1b8c92: Pulling fs layer
-076cba098ace: Pulling fs layer
-02782329cc64: Pulling fs layer
-9c8da0bf82ec: Pulling fs layer
-0c4023204e5b: Pulling fs layer
-4e5b6da3de5c: Pulling fs layer
-aa4e89108622: Pulling fs layer
-8b35d7212965: Pulling fs layer
-cd656a2df58f: Pulling fs layer
-ce5cd2f9c1b6: Pulling fs layer
+aa8340eb347a: Pulling fs layer
+72f3c2dd1b0c: Pulling fs layer
+e82bdafc81fb: Pulling fs layer
 cce880541c96: Pulling fs layer
-febcea9aff3d: Pulling fs layer
-c102e89cc99c: Pulling fs layer
-d0058e4497e4: Pulling fs layer
+aa4e89108622: Pulling fs layer
+9154acfb7f6b: Pulling fs layer
+5dd16e95d31e: Pulling fs layer
+96b2c12db395: Pulling fs layer
+dd051e1b8c92: Pulling fs layer
+9e776a6cbb56: Pulling fs layer
+7d8de081ecaa: Pulling fs layer
+076cba098ace: Pulling fs layer
+10137e1bd11b: Pulling fs layer
+0c4023204e5b: Pulling fs layer
+c9a78f3bb6b3: Pulling fs layer
 076cba098ace: Download complete
-9c8da0bf82ec: Download complete
-cce880541c96: Download complete
-febcea9aff3d: Download complete
-4e5b6da3de5c: Download complete
-aaad0407da99: Download complete
 44136fa355b3: Already exists
-8b35d7212965: Download complete
-d0058e4497e4: Download complete
+cce880541c96: Download complete
+9154acfb7f6b: Download complete
+96b2c12db395: Download complete
 aa4e89108622: Download complete
-cd656a2df58f: Download complete
-c102e89cc99c: Download complete
-02782329cc64: Download complete
-dd051e1b8c92: Download complete
-4d1f8d9b4b57: Download complete
+5dd16e95d31e: Download complete
+9e776a6cbb56: Download complete
+c9a78f3bb6b3: Download complete
+72f3c2dd1b0c: Download complete
+973905d408e1: Download complete
 0c4023204e5b: Download complete
+10137e1bd11b: Download complete
+e82bdafc81fb: Download complete
+dd051e1b8c92: Download complete
+aa8340eb347a: Download complete
 dd051e1b8c92: Pull complete
+7d8de081ecaa: Download complete
 076cba098ace: Pull complete
 0c4023204e5b: Pull complete
-ce5cd2f9c1b6: Download complete
-aa4e89108622: Pull complete
 cce880541c96: Pull complete
-d0058e4497e4: Pull complete
-c102e89cc99c: Pull complete
-cd656a2df58f: Pull complete
-9c8da0bf82ec: Pull complete
-4e5b6da3de5c: Pull complete
-8b35d7212965: Pull complete
-02782329cc64: Pull complete
-febcea9aff3d: Pull complete
-ce5cd2f9c1b6: Pull complete
-4d1f8d9b4b57: Pull complete
-Digest: sha256:8e4b6bef96417ec98a35dc103c99cc64fc229a01e584e56d95d9004d2003c02a
+aa4e89108622: Pull complete
+c9a78f3bb6b3: Pull complete
+72f3c2dd1b0c: Pull complete
+e82bdafc81fb: Pull complete
+9154acfb7f6b: Pull complete
+96b2c12db395: Pull complete
+5dd16e95d31e: Pull complete
+10137e1bd11b: Pull complete
+9e776a6cbb56: Pull complete
+7d8de081ecaa: Pull complete
+aa8340eb347a: Pull complete
+Digest: sha256:d4cc60d8f4f2b103425ae4206ddbb2f2cc8f01b3280c7b9f9b4f1a5dc9eb279e
 Status: Downloaded newer image for louislam/uptime-kuma:2
 docker.io/louislam/uptime-kuma:2
 >> Tagging to ghcr.io/whitisnotme/image-01:2...
 >> Pushing...
 The push refers to repository [ghcr.io/whitisnotme/image-01]
-076cba098ace: Unavailable
-cce880541c96: Unavailable
-8b35d7212965: Unavailable
-c102e89cc99c: Unavailable
-ce5cd2f9c1b6: Unavailable
-febcea9aff3d: Unavailable
-dd051e1b8c92: Unavailable
+aa8340eb347a: Unavailable
+72f3c2dd1b0c: Unavailable
+9154acfb7f6b: Unavailable
 aa4e89108622: Unavailable
-cd656a2df58f: Unavailable
-02782329cc64: Unavailable
-9c8da0bf82ec: Unavailable
-4e5b6da3de5c: Unavailable
-4d1f8d9b4b57: Unavailable
-0c4023204e5b: Unavailable
-d0058e4497e4: Unavailable
-0c4023204e5b: Unavailable
-d0058e4497e4: Unavailable
 076cba098ace: Unavailable
+7d8de081ecaa: Unavailable
+5dd16e95d31e: Unavailable
 cce880541c96: Unavailable
-8b35d7212965: Unavailable
-c102e89cc99c: Unavailable
-ce5cd2f9c1b6: Unavailable
-febcea9aff3d: Unavailable
+c9a78f3bb6b3: Unavailable
+96b2c12db395: Unavailable
+9e776a6cbb56: Unavailable
+e82bdafc81fb: Unavailable
+10137e1bd11b: Unavailable
 dd051e1b8c92: Unavailable
+0c4023204e5b: Unavailable
+076cba098ace: Unavailable
+7d8de081ecaa: Unavailable
+5dd16e95d31e: Unavailable
+cce880541c96: Unavailable
+c9a78f3bb6b3: Unavailable
+96b2c12db395: Unavailable
+9e776a6cbb56: Unavailable
+e82bdafc81fb: Unavailable
+10137e1bd11b: Unavailable
+dd051e1b8c92: Unavailable
+0c4023204e5b: Unavailable
+aa8340eb347a: Unavailable
+72f3c2dd1b0c: Unavailable
+9154acfb7f6b: Unavailable
 aa4e89108622: Unavailable
-cd656a2df58f: Unavailable
-02782329cc64: Unavailable
-9c8da0bf82ec: Unavailable
-4e5b6da3de5c: Unavailable
-4d1f8d9b4b57: Unavailable
-4d1f8d9b4b57: Unavailable
-0c4023204e5b: Unavailable
-d0058e4497e4: Unavailable
-076cba098ace: Unavailable
-cce880541c96: Unavailable
-8b35d7212965: Unavailable
-c102e89cc99c: Unavailable
-ce5cd2f9c1b6: Unavailable
-febcea9aff3d: Unavailable
+c9a78f3bb6b3: Unavailable
+96b2c12db395: Unavailable
+9e776a6cbb56: Unavailable
+e82bdafc81fb: Unavailable
+10137e1bd11b: Unavailable
 dd051e1b8c92: Unavailable
+0c4023204e5b: Unavailable
+aa8340eb347a: Unavailable
+72f3c2dd1b0c: Unavailable
+9154acfb7f6b: Unavailable
 aa4e89108622: Unavailable
-cd656a2df58f: Unavailable
-02782329cc64: Unavailable
-9c8da0bf82ec: Unavailable
-4e5b6da3de5c: Unavailable
-8b35d7212965: Unavailable
-c102e89cc99c: Unavailable
-ce5cd2f9c1b6: Unavailable
-febcea9aff3d: Layer already exists
-dd051e1b8c92: Unavailable
-aa4e89108622: Layer already exists
-cd656a2df58f: Unavailable
-02782329cc64: Unavailable
-9c8da0bf82ec: Unavailable
-4e5b6da3de5c: Unavailable
-4d1f8d9b4b57: Unavailable
-0c4023204e5b: Unavailable
-d0058e4497e4: Unavailable
 076cba098ace: Unavailable
+7d8de081ecaa: Unavailable
+5dd16e95d31e: Unavailable
 cce880541c96: Unavailable
-d0058e4497e4: Layer already exists
-076cba098ace: Layer already exists
-cce880541c96: Layer already exists
-8b35d7212965: Layer already exists
-c102e89cc99c: Layer already exists
-ce5cd2f9c1b6: Layer already exists
+9e776a6cbb56: Unavailable
+e82bdafc81fb: Unavailable
+10137e1bd11b: Unavailable
 dd051e1b8c92: Layer already exists
-cd656a2df58f: Layer already exists
-02782329cc64: Layer already exists
-9c8da0bf82ec: Layer already exists
-4e5b6da3de5c: Layer already exists
-4d1f8d9b4b57: Layer already exists
+0c4023204e5b: Unavailable
+aa8340eb347a: Unavailable
+72f3c2dd1b0c: Unavailable
+9154acfb7f6b: Unavailable
+aa4e89108622: Unavailable
+076cba098ace: Unavailable
+7d8de081ecaa: Unavailable
+5dd16e95d31e: Unavailable
+cce880541c96: Layer already exists
+c9a78f3bb6b3: Unavailable
+96b2c12db395: Unavailable
 0c4023204e5b: Layer already exists
-2: digest: sha256:bc81e600a1b18824e7eaecbb0167c2a1c732475fc499c1e3253752b965946036 size: 3156
+aa8340eb347a: Unavailable
+72f3c2dd1b0c: Unavailable
+9154acfb7f6b: Unavailable
+aa4e89108622: Layer already exists
+076cba098ace: Layer already exists
+7d8de081ecaa: Unavailable
+5dd16e95d31e: Unavailable
+c9a78f3bb6b3: Unavailable
+96b2c12db395: Unavailable
+9e776a6cbb56: Unavailable
+e82bdafc81fb: Unavailable
+10137e1bd11b: Unavailable
+c9a78f3bb6b3: Unavailable
+96b2c12db395: Unavailable
+9e776a6cbb56: Unavailable
+e82bdafc81fb: Unavailable
+10137e1bd11b: Unavailable
+aa8340eb347a: Unavailable
+72f3c2dd1b0c: Unavailable
+7d8de081ecaa: Unavailable
+7d8de081ecaa: Unavailable
+10137e1bd11b: Unavailable
+72f3c2dd1b0c: Unavailable
+9154acfb7f6b: Pushed
+5dd16e95d31e: Pushed
+96b2c12db395: Pushed
+9e776a6cbb56: Pushed
+10137e1bd11b: Pushed
+72f3c2dd1b0c: Pushed
+e82bdafc81fb: Pushed
+c9a78f3bb6b3: Pushed
+aa8340eb347a: Pushed
+7d8de081ecaa: Pushed
+2: digest: sha256:42cb991ea7745dfe700576731794746bc625b7a694ebd2eb0c7e75cd3c120a2f size: 3156
 
  Info -> Not all multiplatform-content is present and only the available single-platform image was pushed
-         [31msha256:8e4b6bef96417ec98a35dc103c99cc64fc229a01e584e56d95d9004d2003c02a[0m -> [32msha256:bc81e600a1b18824e7eaecbb0167c2a1c732475fc499c1e3253752b965946036[0m
-=== Sync Success: 2026-11-30 05:55:06 ===
+         [31msha256:d4cc60d8f4f2b103425ae4206ddbb2f2cc8f01b3280c7b9f9b4f1a5dc9eb279e[0m -> [32msha256:42cb991ea7745dfe700576731794746bc625b7a694ebd2eb0c7e75cd3c120a2f[0m
+=== Sync Success: 2026-12-01 13:59:31 ===
